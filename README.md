@@ -352,8 +352,6 @@ Run all cells to reproduce the data cleaning and analysis.
 
 ### 3. Execute SQL Queries
 
-Open:
-
 ```
 SQL/E_Commerce_queries.sql
 ```
@@ -363,8 +361,6 @@ Execute the queries using **MySQL Workbench** or any SQL client.
 ---
 
 ### 4. Open the Power BI Dashboard
-
-Open:
 
 ```
 Power BI/E_Commerce_Sales_Dashboard.pbix
@@ -376,26 +372,13 @@ Refresh the data source if required.
 
 # 📚 Dataset Information
 
-**Dataset:** Sample_Superstore.csv
+**Dataset:** Sample_ Superstore.csv
 
 **Approximate Records:** 9,994 Rows
 
 **Columns:** 21
 
 The Sample Superstore dataset is a popular dataset used for sales analysis, business intelligence, and dashboard development projects.
-
----
-
-# 🚀 Future Improvements
-
-- Sales Forecasting using Machine Learning
-- Customer Segmentation
-- RFM Analysis
-- Customer Lifetime Value Prediction
-- Profit Prediction Models
-- Interactive KPI Dashboard
-- Automated Report Refresh
-- Real-time Data Integration
 
 ---
 
@@ -412,7 +395,6 @@ I enjoy solving business problems using **Python**, **SQL**, and **Power BI**, t
 ### Connect with Me
 
 - **GitHub:** https://github.com/deendayal038
-- **LinkedIn:** *(Add your LinkedIn profile here)*
 
 ---
 
