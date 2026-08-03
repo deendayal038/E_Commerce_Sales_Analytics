@@ -25,7 +25,6 @@ An end-to-end Data Analytics project that demonstrates the complete analytics wo
 - [Skills Demonstrated](#-skills-demonstrated)
 - [How to Run](#-how-to-run-the-project)
 - [Dataset Information](#-dataset-information)
-- [Future Improvements](#-future-improvements)
 - [Author](#-author)
 - [License](#-license)
 
@@ -352,6 +351,8 @@ Run all cells to reproduce the data cleaning and analysis.
 
 ### 3. Execute SQL Queries
 
+Open:
+
 ```
 SQL/E_Commerce_queries.sql
 ```
@@ -361,6 +362,8 @@ Execute the queries using **MySQL Workbench** or any SQL client.
 ---
 
 ### 4. Open the Power BI Dashboard
+
+Open:
 
 ```
 Power BI/E_Commerce_Sales_Dashboard.pbix
