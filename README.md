@@ -21,6 +21,7 @@ An end-to-end Data Analytics project that demonstrates the complete analytics wo
 - [Dashboard Features](#-dashboard-features)
 - [Dashboard Preview](#-dashboard-preview)
 - [Key Insights](#-key-insights)
+- [Business Recommendations](#-Business-Recommendations)
 - [Project Outcomes](#-project-outcomes)
 - [Skills Demonstrated](#-skills-demonstrated)
 - [How to Run](#-how-to-run-the-project)
@@ -36,11 +37,11 @@ This project demonstrates a complete **Data Analytics pipeline** using the popul
 
 The objective is to transform raw sales data into meaningful business insights through:
 
-- 🧹 Data Cleaning using Python
-- 📊 Exploratory Data Analysis (EDA)
-- 🗃️ SQL-based Business Analysis
-- 📈 Interactive Power BI Dashboard
-- 💡 Business Insights & Recommendations
+-  Data Cleaning using Python
+-  Exploratory Data Analysis (EDA)
+-  SQL-based Business Analysis
+-  Interactive Power BI Dashboard
+-  Business Insights & Recommendations
 
 This project showcases the practical skills expected from a Data Analyst, including data preprocessing, querying databases, visualization, dashboard development, and business storytelling.
 
@@ -177,6 +178,9 @@ Topics covered include:
 - Segment Analysis
 - Discount vs Profit
 - State-wise Performance
+- Window Functions
+- CTEs
+- CASE Statements
 
 **File**
 
@@ -213,7 +217,7 @@ Contains dashboard screenshots used in this repository.
 
 ## 📄 Business_Insights.md
 
-Contains detailed business insights and recommendations derived from Python, SQL, and Power BI analysis.
+Contains detailed business insights and business recommendations derived from Python, SQL, and Power BI analysis.
 
 Topics include:
 
@@ -280,7 +284,17 @@ The Power BI dashboard includes:
 - Analyzed monthly sales trends for business planning.
 - Built interactive dashboards to support data-driven decision making.
 
-For detailed findings, refer to **Business_Insights.md**.
+---
+
+# 🚀 Business Recommendations
+
+- Optimize discount strategies to improve profitability across low-margin product categories.
+- Increase investment in high-performing Technology products to maximize sales and profit.
+- Improve performance in underperforming regions through targeted pricing and marketing strategies.
+- Strengthen customer retention by focusing on high-value customers with personalized offers and loyalty programs.
+- Prepare for seasonal demand by optimizing inventory and promotional campaigns during peak sales periods.
+
+📄 For detailed insights and recommendations , see **[Business_Insights.md](Business_Insights.md)**.
 
 ---
 
@@ -409,10 +423,10 @@ See the **LICENSE** file for more information.
 
 ---
 
-## ⭐ Support
+## Support
 
 If you found this project helpful or learned something from it:
 
-⭐ **Please consider giving this repository a Star!**
+**Please consider giving this repository a Star!**
 
 Your support and feedback are greatly appreciated.

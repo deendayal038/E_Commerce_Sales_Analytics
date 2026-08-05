@@ -129,3 +129,67 @@ Categorizing orders into Profit, Break Even, and Loss provides a quick overview 
 
 ## Discount Status Analysis
 Classifying orders based on discount levels helps evaluate the effectiveness of discount strategies. A high number of heavily discounted orders may increase sales volume but can negatively impact overall profit margins.
+
+---
+
+# 🚀 Business Recommendations
+
+Based on the analysis, the following recommendations can help improve sales performance, profitability, and overall business growth.
+
+## 1. Optimize Discount Strategy
+
+Furniture received the highest average discounts while generating relatively low profit margins. The company should review its discount policies, especially for low-margin products, to improve overall profitability without significantly affecting sales volume.
+
+---
+
+## 2. Focus on High-Profit Categories
+
+Technology emerged as the highest-performing category in both sales and profit. Increasing inventory, marketing investment, and promotional efforts for Technology products can further maximize revenue and profit.
+
+---
+
+## 3. Improve Performance in Loss-Making Regions
+
+States such as Texas, Ohio, and Pennsylvania reported negative profits. A detailed review of pricing, logistics costs, shipping expenses, and discount policies should be conducted to identify the causes of these losses and implement corrective measures.
+
+---
+
+## 4. Strengthen Customer Retention
+
+A relatively small group of customers contributes a significant share of total revenue. Introducing loyalty programs, personalized offers, and targeted engagement strategies can improve customer retention and increase customer lifetime value.
+
+---
+
+## 5. Prepare for Seasonal Demand
+
+Sales consistently peak during November and December. Increasing inventory levels, staffing, and marketing campaigns before the holiday season can help meet customer demand and maximize revenue opportunities.
+
+---
+
+## 6. Review Loss-Making Products
+
+Products generating negative profits should be analyzed individually. The business should consider adjusting prices, negotiating supplier costs, reducing discounts, or discontinuing consistently unprofitable products.
+
+---
+
+## 7. Increase Average Order Value
+
+Although Office Supplies recorded the highest number of orders, the average order value remains relatively low. Cross-selling, product bundles, and volume-based promotions can encourage customers to purchase additional products and increase revenue per transaction.
+
+---
+
+## 8. Improve Profitability Instead of Only Increasing Sales
+
+High sales do not always translate into high profits. Future business decisions should prioritize profitability by carefully balancing pricing strategies, discount policies, and operational costs rather than focusing solely on increasing sales volume.
+
+---
+
+## 9. Expand High-Performing Markets
+
+The West and East regions consistently generate strong sales. These regions should receive continued investment through targeted marketing campaigns, expanded product availability, and customer engagement initiatives to sustain long-term growth.
+
+---
+
+## 10. Adopt Data-Driven Decision Making
+
+The interactive Power BI dashboard should be used as a decision-support tool to continuously monitor KPIs such as sales, profit, customer segments, regional performance, product performance, and discount effectiveness. Regular analysis will enable faster identification of business opportunities and operational challenges.
